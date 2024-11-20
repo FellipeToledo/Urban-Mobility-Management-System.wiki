@@ -66,7 +66,7 @@ Certifique-se de compreender a estrutura do projeto antes de realizar contribui�
 * /event-service: Microsserviço responsável pela gestão de eventos.
 * /config-server: Servidor de configuração para centralizar propriedades.
 * /discovery-server: Servidor de descoberta para registro de serviços.
-Consulte a seção Arquitetura para mais informações.
+Consulte a seção [Arquitetura](https://github.com/FellipeToledo/Urban-Mobility-Management-System/wiki/Arquitetura) para mais informações.
 
 ___
 ## **Fluxo de Revisão**
