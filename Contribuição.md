@@ -1,5 +1,3 @@
-# **Contribuição**
-
 Bem-vindo(a) à seção de contribuição do **Urban Mobility Management System (UMMS)**! Aqui você encontrará todas as orientações necessárias para colaborar com o projeto de forma organizada e eficiente.
 
 ---
