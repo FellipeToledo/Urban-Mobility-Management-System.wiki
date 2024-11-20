@@ -99,5 +99,5 @@ O desenvolvimento do UMMS segue um ciclo rigoroso, composto pelas etapas:
 
 ## **Contribua com o Projeto**
 
-Estamos abertos a contribuições! Confira a seção [**Contribuição**](#) para saber como colaborar. Sinta-se à vontade para relatar problemas, sugerir melhorias ou participar ativamente no desenvolvimento do UMMS.
+Estamos abertos a contribuições! Confira a seção [Contribuição](https://github.com/FellipeToledo/Urban-Mobility-Management-System/wiki/Contribui%C3%A7%C3%A3o) para saber como colaborar. Sinta-se à vontade para relatar problemas, sugerir melhorias ou participar ativamente no desenvolvimento do UMMS.
 
