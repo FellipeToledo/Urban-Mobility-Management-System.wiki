@@ -1,7 +1,3 @@
-# Documentação do Serviço de Gestão de Eventos
-
----
-
 ## Visão Geral
 
 O serviço de gestão de eventos tem como objetivo gerenciar eventos, tanto programados quanto não programados, utilizando a arquitetura Spring e várias anotações para facilitar a transação e a validação. Ele se vale de repositórios e DAOs para acessar e manipular dados do banco de dados. Está estruturado para fornecer métodos simplificados de criação, atualização, busca e exclusão de eventos.
