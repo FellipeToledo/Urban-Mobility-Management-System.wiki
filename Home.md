@@ -16,7 +16,7 @@ O sistema é desenvolvido com base em uma arquitetura de microsserviços, garant
 
 1. **Gerenciamento de Eventos:**
    - Cadastro de eventos programados (ex.: interdições planejadas) e não programados (ex.: acidentes, quedas de árvores).
-   - Atualização de **[Status](https://github.com/FellipeToledo/Urban-Mobility-Management-System/wiki/Status-dos-Eventos)**, gravidade e impacto no tráfego.
+   - Atualização de **[Status](https://github.com/FellipeToledo/Urban-Mobility-Management-System/wiki/Status-dos-Eventos)**, **[Gravidade](https://github.com/FellipeToledo/Urban-Mobility-Management-System/wiki/Gravidade-dos-Eventos)** e impacto no tráfego.
 
 2. **Rastreamento em Tempo Real:**
    - Monitoramento contínuo de eventos em andamento.
